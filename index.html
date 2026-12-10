@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Profil — fahmiizz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<!-- HUBUNGKAN KE FILE CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div>
+    <div class="loader-num" id="loadNum">0</div>
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div class="mesh"></div>
+<div class="grid-lines"></div>
+
+<nav class="nav">
+  <div class="logo">miiz<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#journey">Perjalanan</a></li>
+    <li><a href="#projects">Proyek</a></li>
+    <li><a href="#hobi">Hobi</a></li>
+    <li><a href="#shop">Jualan</a></li>
+  </ul>
+  <button id="musicToggle" class="music-btn" title="Musik On/Off" aria-label="Toggle music">
+    <svg class="icon-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"/>
+      <circle cx="6" cy="18" r="3"/>
+      <circle cx="18" cy="16" r="3"/>
+    </svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+      <rect x="6" y="4" width="4" height="16" rx="1"/>
+      <rect x="14" y="4" width="4" height="16" rx="1"/>
+    </svg>
+    <span class="music-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+  </button>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="hero-badge">Profil Pribadi</div>
+    <h1>Halo, saya <span class="grad">miazzzn</span></h1>
+    <div class="typewriter" id="tw"></div>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        Kenalan Yuk
+      </a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track" id="marquee">
+    <span>Basketball</span><span>Free Fire</span><span>Ngoding</span>
+    <span>Astronomi</span><span>Night Owl</span><span>Coffee </span>
+  </div>
+</div>
+
+<section id="about" class="section reveal">
+  <div class="section-label">01 / Tentang</div>
+  <h2 class="section-title">Siapa <span class="grad">saya?</span></h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>Halo! Saya <strong>fahmi</strong>. Saya orang yang suka belajar hal baru &mdash; dari <strong>ngoding</strong> sampai <strong>astronomi</strong>. Buat saya, rasa penasaran adalah bahan bakar utama buat terus berkembang.</p>
+      <p>Di waktu luang, saya suka <strong>main basket</strong> bareng teman, <strong>main Free Fire</strong> buat hiburan, atau ngulik hal-hal random soal <strong>alam semesta</strong>.</p>
+      <div class="stats">
+        <div class="stat"><div class="stat-num">4</div><div class="stat-label">Hobi</div></div>
+        <div class="stat"><div class="stat-num">&infin;</div><div class="stat-label">Penasaran</div></div>
+        <div class="stat"><div class="stat-num">1</div><div class="stat-label">Tujuan</div></div>
+      </div>
+    </div>
+    <div class="avatar-wrap">
+      <div class="avatar">
+        <!-- GANTI JADI <img src="foto.jpg" alt="Foto Saya" /> JIKA MAU PAKAI FOTO -->
+        <div class="avatar">
+  <img src="foto.jpg" alt="Foto Saya" />
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="section reveal">
+  <div class="section-label">02 / Perjalanan</div>
+  <h2 class="section-title">Jejak <span class="grad">Langkah</span></h2>
+  <p class="section-sub">Momen-momen kecil yang membentuk saya sampai sekarang.</p>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-year">2018</div>
+        <h3>Kenal Free Fire</h3>
+        <p>Pertama kali main game battle royale ini &mdash; dari sini kenal dunia gaming online dan turnamen.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-year">2020</div>
+        <h3>Mulai Ngoding &amp; Jatuh Cinta Astronomi</h3>
+        <p>Nulis baris kode pertama sekaligus mulai penasaran sama bintang, planet, dan luasnya alam semesta.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-year">2025</div>
+        <h3>Coba Basket</h3>
+        <p>Mulai main basket, belajar arti kerja sama tim dan sportivitas di lapangan.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-year">Sekarang</div>
+        <h3>Terus Belajar &amp; Berkembang</h3>
+        <p>Masih konsisten di hobi-hobi ini &mdash; sambil cari hal baru untuk dipelajari.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <div class="section-label">03 / Karya</div>
+  <h2 class="section-title">Proyek <span class="grad">Pilihan</span></h2>
+  <p class="section-sub">Proyek yang sudah saya buat dan kembangkan.</p>
+  
+  <div class="projects-grid">
+    
+    <!-- ================= WHATSAPP PRIBADI ================= -->
+    <!-- GANTI LINK_WEB_KAMU_DISINI DENGAN LINK ASLI -->
+    <a class="project" href="https://quanteradigitalspace.vercel.app/" target="_blank">
+      <div class="project-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </div>
+      <h3>quantera space</h3>
+      <p>quantera adalah tempat space dimana anda tempat belajar</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">Baileys</span></div>
+    </a>
+
+  </div>
+</section>
+
+<section id="hobi" class="section reveal">
+  <div class="section-label">04 / Hobi</div>
+  <h2 class="section-title">Hobi &amp; <span class="grad">Minat</span></h2>
+  <p class="section-sub">Hal-hal yang bikin hidup saya berwarna.</p>
+  <div class="hobby-grid">
+
+    <div class="hobby-card">
+      <span class="hobby-year">Sejak 2025</span>
+      <div class="hobby-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2v20"/>
+          <path d="M4.5 4.5c3 3 4.5 7.5 4.5 7.5s-1.5 4.5-4.5 7.5"/>
+          <path d="M19.5 4.5c-3 3-4.5 7.5-4.5 7.5s1.5 4.5 4.5 7.5"/>
+        </svg>
+      </div>
+      <h4>Basket</h4>
+      <p>Main basket sejak 2025. Suka tantangan &amp; kerja sama tim di lapangan.</p>
+    </div>
+
+    <div class="hobby-card">
+      <span class="hobby-year">Sejak 2018</span>
+      <div class="hobby-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+        </svg>
+      </div>
+      <h4>Game Free Fire</h4>
+      <p>Main Free Fire sejak 2018. Masih main sampai sekarang buat hiburan.</p>
+    </div>
+
+    <div class="hobby-card">
+      <span class="hobby-year">Sejak 2020</span>
+      <div class="hobby-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+        </svg>
+      </div>
+      <h4>Ngoding</h4>
+      <p>Mulai ngoding sejak 2020. Dari penasaran jadi passion sampai sekarang.</p>
+    </div>
+
+    <div class="hobby-card">
+      <span class="hobby-year">Sejak 2020</span>
+      <div class="hobby-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="6"/>
+          <ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-30 12 12)"/>
+        </svg>
+      </div>
+      <h4>Astronomi</h4>
+      <p>Suka astronomi sejak 2020. Kagum sama luasnya alam semesta.</p>
+    </div>
+
+  </div>
+
+  <h3 class="sub-heading">Fun Facts</h3>
+  <div class="facts-grid">
+    <div class="fact-card">
+      <div class="fact-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div class="fact-text"><strong>Night Owl</strong><p>Paling semangat ngoding jam 11 malam ke atas.</p></div>
+    </div>
+    <div class="fact-card">
+      <div class="fact-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+      <div class="fact-text"><strong>Coffee Addict</strong><p>Kopi hitam + laptop = kombinasi paling produktif.</p></div>
+    </div>
+    <div class="fact-card">
+      <div class="fact-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg></div>
+      <div class="fact-text"><strong>Anti Ribet</strong><p>Lebih suka langsung aksi daripada banyak janji.</p></div>
+    </div>
+    <div class="fact-card">
+      <div class="fact-emoji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <div class="fact-text"><strong>Detail Freak</strong><p>Suka marah kecil kalau tombol kurang 2px dari tempatnya.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="section reveal">
+  <div class="section-label">05 / Layanan</div>
+  <h2 class="section-title">Jasa Pasang <span class="grad">Bot WhatsApp</span></h2>
+  <p class="section-sub">Butuh bot WhatsApp untuk jualan, grup, atau komunitas? Order langsung via WhatsApp di bawah ini.</p>
+
+  <div class="shop-grid">
+    
+    <div class="product">
+      <div class="product-badge">Terlaris</div>
+      <div class="product-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </div>
+      <h3>Pasang Bot WA</h3>
+      <p class="product-desc">Jasa pasang bot WhatsApp sampai bisa dipakai, tinggal scan QR.</p>
+      <div class="product-price">Rp 15.000<span>/install</span></div>
+      <ul class="product-features">
+        <li>Bisa request fitur</li>
+        <li>Gratis bantuan setup</li>
+        <li>Garansi 3 hari</li>
+      </ul>
+      <a class="btn-order" href="https://wa.me/6283153748409?text=Halo%2C%20saya%20mau%20order%20*Jasa%20Pasang%20Bot%20WA*" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9 1-3.6-.2-.4C2.6 15.8 2 14 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+
+    <div class="product">
+      <div class="product-badge">Script</div>
+      <div class="product-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <h3>Script Bot WA</h3>
+      <p class="product-desc">Beli script bot mentah (source code) untuk kamu pasang sendiri.</p>
+      <div class="product-price">Rp 25.000<span>/script</span></div>
+      <ul class="product-features">
+        <li>Full source code</li>
+        <li>Banyak fitur siap pakai</li>
+        <li>Gratis update</li>
+      </ul>
+      <a class="btn-order" href="https://wa.me/6283153748409?text=Halo%2C%20saya%20mau%20order%20*Script%20Bot%20WA*" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9 1-3.6-.2-.4C2.6 15.8 2 14 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+
+    <div class="product">
+      <div class="product-badge">Hosting</div>
+      <div class="product-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+      </div>
+      <h3>Panel / Hosting Bot</h3>
+      <p class="product-desc">Sewa server panel Pterodactyl biar bot WA kamu online 24 jam.</p>
+      <div class="product-price">Rp 10.000<span>/bulan</span></div>
+      <ul class="product-features">
+        <li>RAM 1-4 GB</li>
+        <li>Anti delay</li>
+        <li>Support full</li>
+      </ul>
+      <a class="btn-order" href="https://wa.me/6283153748409?text=Halo%2C%20saya%20mau%20order%20*Panel%20Hosting%20Bot*" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9 1-3.6-.2-.4C2.6 15.8 2 14 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-social">
+    <a href="https://github.com/diesuwardi27-ui" target="_blank" rel="noopener" title="Buka GitHub" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.3c-.2-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.3c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/>
+      </svg>
+      <span>GitHub</span>
+    </a>
+
+    <a href="https://wa.me/6283153748409" target="_blank" rel="noopener" title="Chat WhatsApp" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/>
+        <path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.1 1.6 5.9L.1 24l6.3-1.6c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm0 22c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.9 1-3.6-.2-.4C2.6 15.8 2 14 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</footer>
+
+<audio id="bgm" loop preload="none">
+  <source src="dev.mp3" type="audio/mpeg" />
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
