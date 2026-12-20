@@ -1,4 +1,4 @@
-const express = require("express");
+ express = require("express");
 const path = require("path");
 const { Readable } = require("stream");
 
@@ -8,7 +8,6 @@ const app = express();
 const API_KEY = "sk-pontalabs-FEq24_q-dJJZwp8fQLWWpp2KE-6PWBm28qwmaXBYxzjQoMUGM17jCGoxaEvtJuwtXO8XV9yY";
 const UPSTREAM = "https://app.pontalabs.zone.id/api/downloader/tiktok";
 const CDN = ["tiktokcdn.com", "tiktokcdn-eu.com", "tiktokcdn-us.com", "tiktok.com", "tiktokv.com", "byteoversea.com", "ibytedtos.com"];
-
 function validTikTok(value) {
   try {
     const u = new URL(value);
@@ -21,11 +20,9 @@ function validCdn(value) {
     return u.protocol === "https:" && CDN.some(d => u.hostname === d || u.hostname.endsWith("." + d));
   } catch (_) { return false; }
 }
-
 app.get("/api/tiktok", async (req, res) => {
   const link = String(req.query.url || "");
   if (!validTikTok(link)) return res.status(400).json({ error: "Link harus berasal dari tiktok.com." });
-  
   try {
     const upstream = await fetch(UPSTREAM + "?url=" + encodeURIComponent(link), {
       headers: { Authorization: "Bearer " + API_KEY }
