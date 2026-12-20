@@ -49,7 +49,7 @@ export default async function handler(req) {
   const link = new URL(req.url).searchParams.get('url') || '';
   if (!isTikTokPage(link)) return json({ error: 'Link harus dari tiktok.com.' }, 400, origin);
 
-  const key = API_KEY === 'ISI_API_KEY_BARU_DISINI' ? process.env.PONTA_KEY : API_KEY;
+  const key = API_KEY === 'sk-pontalabs-FEq24_q-dJJZwp8fQLWWpp2KE-6PWBm28qwmaXBYxzjQoMUGM17jCGoxaEvtJuwtXO8XV9yY' ? process.env.PONTA_KEY : API_KEY;
   if (!key) return json({ error: 'API key belum diisi di api/tiktok.js.' }, 500, origin);
 
   let r;
